@@ -20,33 +20,34 @@
 
   <main id="home">
     <section class="hero" id="heroPanel">
-      <p class="eyebrow" data-i18n="eyebrow">A BEAUTIFUL COLLECTION OF ISLAMIC KALAAM</p>
-      <div class="calligraphy-wrap"><img class="calligraphy" src="assets/durood-shareef-calligraphy.png" alt="Decorative Durood Shareef calligraphy"></div>
-      <p class="hero-copy" data-i18n="heroCopy">Naat, Hamd, Manqabat aur Islamic kalaam dhoondhne ki ek khoobsurat jagah.</p>
-      <button id="heroSearch" class="primary-btn"><span aria-hidden="true">⌕</span> <span data-i18n="searchButton">Search</span></button>
-    </section>
-
-    <section id="searchPanel" class="search-panel glass" aria-label="Search kalaam" hidden>
-      <div class="search-tools">
-        <div class="category-select-wrap">
-          <button id="categoryToggle" class="category-select" aria-expanded="false" aria-controls="categoryMenu"><span id="selectedCategory">All</span><span aria-hidden="true">⌄</span></button>
-          <div id="categoryMenu" class="category-menu" hidden>
-            <button data-category="All">All</button>
-            <button data-category="Naat">Naat</button>
-            <button data-category="Hamd">Hamd</button>
-            <button data-category="Manqabat">Manqabat</button>
-            <button data-category="Seharh Bar">Seharh Bar</button>
-            <button data-category="Kalam">Kalam</button>
-            <button data-category="Salam">Salam</button>
-            <button data-category="Qaseeda">Qaseeda</button>
-            <button data-category="Munajaat">Munajaat</button>
-            <button data-category="Others">Others</button>
-          </div>
-        </div>
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search Naat, Hamd, Manqabat or a line..." aria-label="Search kalaam"><button id="clearSearch" class="clear-btn" type="button" aria-label="Clear search">×</button></label>
-        <button id="searchClose" class="close-search" type="button" aria-label="Close search">×</button>
+      <div class="hero-content" id="heroContent">
+        <p class="eyebrow" data-i18n="eyebrow">A BEAUTIFUL COLLECTION OF ISLAMIC KALAAM</p>
+        <div class="calligraphy-wrap"><img class="calligraphy" src="assets/durood-shareef-calligraphy.png" alt="Decorative Durood Shareef calligraphy"></div>
+        <p class="hero-copy" data-i18n="heroCopy">Naat, Hamd, Manqabat aur Islamic kalaam dhoondhne ki ek khoobsurat jagah.</p>
+        <button id="heroSearch" class="primary-btn"><span aria-hidden="true">⌕</span> <span data-i18n="searchButton">Search</span></button>
       </div>
-      <p class="search-hint" data-i18n="searchHint">Title, poet, category ya lyrics ki kisi line se search karein</p>
+      <section id="searchPanel" class="search-panel" aria-label="Search kalaam" aria-hidden="true">
+        <div class="search-tools">
+          <div class="category-select-wrap">
+            <button id="categoryToggle" class="category-select" aria-expanded="false" aria-controls="categoryMenu"><span id="selectedCategory">All</span><span aria-hidden="true">⌄</span></button>
+            <div id="categoryMenu" class="category-menu" hidden>
+              <button data-category="All" class="active">All</button>
+              <button data-category="Naat">Naat</button>
+              <button data-category="Hamd">Hamd</button>
+              <button data-category="Manqabat">Manqabat</button>
+              <button data-category="Seharh Bar">Seharh Bar</button>
+              <button data-category="Kalam">Kalam</button>
+              <button data-category="Salam">Salam</button>
+              <button data-category="Qaseeda">Qaseeda</button>
+              <button data-category="Munajaat">Munajaat</button>
+              <button data-category="Others">Others</button>
+            </div>
+          </div>
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search Naat, Hamd, Manqabat or a line..." aria-label="Search kalaam"><button id="clearSearch" class="clear-btn" type="button" aria-label="Clear search">×</button></label>
+          <button id="searchClose" class="close-search" type="button" aria-label="Close search">×</button>
+        </div>
+        <p class="search-hint" data-i18n="searchHint">Title, poet, category ya lyrics ki kisi line se search karein</p>
+      </section>
     </section>
 
     <section class="trending-section">
