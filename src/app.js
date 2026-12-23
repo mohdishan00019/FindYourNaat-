@@ -22,11 +22,20 @@ function render(){
 }
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function openSearch(){
- $('#heroPanel').classList.add('is-hidden');
- window.setTimeout(()=>{$('#heroPanel').hidden=true;$('#searchPanel').hidden=false;$('#searchInput').focus({preventScroll:true});},220);
+ const hero=$('#heroPanel');
+ if(hero.classList.contains('search-active')){ $('#searchInput').focus({preventScroll:true}); return; }
+ $('#categoryMenu').hidden=true;
+ $('#categoryToggle').setAttribute('aria-expanded','false');
+ hero.classList.add('search-active');
+ $('#searchPanel').setAttribute('aria-hidden','false');
+ window.setTimeout(()=>$('#searchInput').focus({preventScroll:true}),260);
 }
 function closeSearch(){
- $('#searchPanel').hidden=true;$('#heroPanel').hidden=false;requestAnimationFrame(()=>$('#heroPanel').classList.remove('is-hidden'));
+ const hero=$('#heroPanel');
+ $('#categoryMenu').hidden=true;
+ $('#categoryToggle').setAttribute('aria-expanded','false');
+ hero.classList.remove('search-active');
+ $('#searchPanel').setAttribute('aria-hidden','true');
 }
 function setLanguage(value){
  lang=value;document.documentElement.lang=value==='hi'?'hi':value==='ur'?'ur':'en';document.body.setAttribute('lang-view',value);
