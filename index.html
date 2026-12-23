@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071c2a"><meta name="description" content="FindYourNaat — discover Naat, Hamd, Manqabat and Islamic kalaam.">
+  <title>FindYourNaat — Sunno • Padho • Mehsoos Karo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body data-theme="dark">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="nav glass">
+    <a class="brand" href="#home"><span class="brand-mark">☪</span><span>FindYour<span class="accent">Naat</span><small>Sunno • Padho • Mehsoos Karo</small></span></a>
+    <nav><a class="active" href="#home" data-i18n="home">Home</a><a href="#categories" data-i18n="categories">Categories</a><a href="#about" data-i18n="about">About</a><a href="#favorites" data-i18n="favorites">Favorites</a></nav>
+    <div class="nav-actions"><button id="themeToggle" class="icon-btn" aria-label="Toggle theme">☀</button><select id="languageSelect" aria-label="Choose language"><option value="roman">Roman Urdu</option><option value="hi">हिन्दी</option><option value="ur">اردو</option></select><button id="menuToggle" class="icon-btn menu-toggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="moon">☾</div><p class="eyebrow">A BEAUTIFUL COLLECTION OF ISLAMIC KALAAM</p>
+      <h1>FindYour<span class="accent">Naat</span></h1><p class="tagline" data-i18n="tagline">Sunno • Padho • Mehsoos Karo</p>
+      <p class="hero-copy" data-i18n="heroCopy">Your place to discover meaningful words of praise, devotion and remembrance.</p>
+      <div class="search glass"><span>⌕</span><input id="searchInput" type="search" placeholder="Search Naat, Hamd, Manqabat, poet or a line..." aria-label="Search kalaam"><button id="clearSearch" class="clear-btn" title="Clear">×</button></div>
+      <p class="search-hint" data-i18n="searchHint">Search by title, poet, category or any lyric line</p>
+    </section>
+    <section id="categories" class="category-row" aria-label="Categories">
+      <button class="chip selected" data-category="All">✦ <span data-i18n="all">All</span></button>
+      <button class="chip" data-category="Naat">☪ Naat</button><button class="chip" data-category="Hamd">🤲 Hamd</button><button class="chip" data-category="Manqabat">✧ Manqabat</button><button class="chip" data-category="Seharh Bar">❖ Seharh Bar</button><button class="chip" data-category="Kalam">▤ Kalam</button><button class="chip" data-category="Salam">♡ Salam</button><button class="chip" data-category="Qaseeda">✺ Qaseeda</button>
+    </section>
+    <section class="content-grid">
+      <div class="main-panel glass">
+        <div class="section-heading"><div><span class="section-icon">✧</span><h2 data-i18n="collectionTitle">Explore Kalaam</h2></div><span id="resultCount" class="muted"></span></div>
+        <div id="results" class="cards"></div><div id="emptyState" class="empty hidden">No kalaam found. Try another search.</div>
+      </div>
+      <aside class="side-column">
+        <div class="side-panel glass"><h3>✦ <span data-i18n="quickLinks">Quick Links</span></h3><a href="#categories" data-category-link="Naat">Popular Naats <span>›</span></a><a href="#categories" data-category-link="Hamd">Hamd <span>›</span></a><a href="#favorites">Your favourites <span>›</span></a><a href="#about">About FindYourNaat <span>›</span></a></div>
+        <div class="side-panel language-panel glass"><div class="globe">◎</div><h3 data-i18n="languageTitle">Read in your language</h3><p>Hindi · Urdu · Roman Urdu</p><div class="language-pills"><span>हिन्दी</span><span>اردو</span><span>Roman</span></div></div>
+      </aside>
+    </section>
+    <section id="favorites" class="bottom-note glass"><span class="heart">♡</span><div><strong data-i18n="saveTitle">Keep your favourites close</strong><p data-i18n="saveCopy">Tap the heart on any card to save it on this device.</p></div></section>
+    <section id="about" class="about"><h2>FindYour<span class="accent">Naat</span></h2><p data-i18n="aboutCopy">A home for Naat, Hamd, Manqabat and every beautiful form of Islamic kalaam.</p></section>
+  </main>
+  <footer>© <span id="year"></span> FindYourNaat <span>•</span> Sunno · Padho · Mehsoos Karo<br><small><a href="policies/index.html">Policies</a> · <a href="policies/terms.html">Terms</a> · <a href="policies/privacy.html">Privacy</a> · <a href="policies/copyright.html">Copyright</a> · <a href="policies/grievance.html">Complaints</a></small></footer>
+  <dialog id="detailDialog" class="detail-dialog glass"><button id="closeDialog" class="dialog-close">×</button><p class="eyebrow" id="detailCategory"></p><h2 id="detailTitle"></h2><p class="muted" id="detailPoet"></p><div id="detailLyrics" class="lyrics"></div><button id="copyLyrics" class="primary-btn">Copy lyrics</button></dialog>
+  <script src="src/app.js"></script>
+</body></html>
